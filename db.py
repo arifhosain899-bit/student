@@ -6,7 +6,7 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 
 # MySQL server address. Format: mysql+pymysql://USERNAME:PASSWORD@HOST:PORT
 # XAMPP: username is root and the password is empty
-SERVER_URL = "mysql+pymysql://root:root@localhost:3306/training"
+SERVER_URL = "postgresql+psycopg2://demo_ccbb_user:FFbUTiGDbvAIe1ii7Iq1Y08T4EPnZasg@dpg-dc4q580u01pc73f02u5g-a.ohio-postgres.render.com/demo_ccbb"
 
 
 engine = create_engine(SERVER_URL)
